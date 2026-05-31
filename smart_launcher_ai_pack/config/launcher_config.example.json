@@ -1,0 +1,74 @@
+{
+  "settings": {
+    "language_mode": "ru_en",
+    "voice_feedback": true,
+    "start_minimized": false,
+    "autostart_enabled": false,
+    "theme": "dark"
+  },
+  "browser": {
+    "chrome_path": "auto"
+  },
+  "targets": {
+    "chrome": {
+      "display_name": "Google Chrome",
+      "type": "app",
+      "path": "auto",
+      "aliases": ["chrome", "google chrome", "хром", "гугл хром"]
+    },
+    "chatgpt": {
+      "display_name": "ChatGPT",
+      "type": "url",
+      "url": "https://chat.openai.com/",
+      "aliases": ["chatgpt", "chat gpt", "gpt", "чатгпт", "чат гпт", "чат gpt", "чат джипити", "джипити", "джи пи ти"]
+    },
+    "youtube_music": {
+      "display_name": "YouTube Music",
+      "type": "url",
+      "url": "https://music.youtube.com/",
+      "aliases": ["youtube music", "yt music", "ютуб музыка", "ютуб мьюзик", "youtube музика", "музыка ютуб"]
+    },
+    "github": {
+      "display_name": "GitHub",
+      "type": "url",
+      "url": "https://github.com/",
+      "aliases": ["github", "git hub", "гитхаб", "гит хаб"]
+    },
+    "google": {
+      "display_name": "Google",
+      "type": "url",
+      "url": "https://google.com/",
+      "aliases": ["google", "гугл"]
+    },
+    "cursor": {
+      "display_name": "Cursor",
+      "type": "app",
+      "path": "auto",
+      "aliases": ["cursor", "курсор", "курсёр"]
+    },
+    "pycharm": {
+      "display_name": "PyCharm",
+      "type": "app",
+      "path": "auto",
+      "aliases": ["pycharm", "py charm", "пайчарм", "пай чарм"]
+    },
+    "codex": {
+      "display_name": "Codex",
+      "type": "app",
+      "path": "auto",
+      "aliases": ["codex", "кодекс", "кодекс cli"]
+    },
+    "pgadmin": {
+      "display_name": "pgAdmin",
+      "type": "app",
+      "path": "auto",
+      "aliases": ["pgadmin", "pg admin", "pgadmin 4", "пг админ", "пи джи админ", "пиджи админ"]
+    },
+    "dota2": {
+      "display_name": "Dota 2",
+      "type": "app",
+      "path": "steam://rungameid/570",
+      "aliases": ["dota", "dota 2", "дота", "дота 2"]
+    }
+  }
+}
